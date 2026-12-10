@@ -26,8 +26,8 @@ CHAT_PLACEHOLDER = "감독님에게 이반의 상황을 이해하는데 도움�
 
 
 # 2. 모델 설정 (테스트로 확정한 값을 적습니다)
-MODEL = "gemini-3.8-flash-lite"                 # 사용할 모델 이름
-TEMPERATURE = 0.5 # 0.0 ~ 2.0 사이 숫자 (낮을수록 일관된 답)
+MODEL = "gemini-3.5-flash-lite"                 # 사용할 모델 이름
+TEMPERATURE = 0.8 # 0.0 ~ 2.0 사이 숫자 (낮을수록 일관된 답)
 
 
 # 3. 전시 모드 (학회·시연 당일에만 True)
