@@ -10,7 +10,7 @@ dm:A00090 a dm:Work ;
     schema:name "아노라"@ko ;
     schema:description "2024년에 개봉한 션 베이커가 감독한 장편 영화이다."@ko ;
     schema:director dm:A00092 ;
-    anr:firstShownAt dm:A00094 .
+    schema:genre dm:A00091, dm:A00093, dm:A00148 .
 
 dm:A00091 a dm:Concept ;
     schema:name "영화"@ko ;
@@ -24,26 +24,15 @@ dm:A00093 a dm:Concept ;
     schema:name "로맨틱 코미디"@ko ;
     schema:description "연애를 중심 사건으로 삼아 웃음을 주는 영화 장르이다."@ko .
 
-dm:A00094 a dm:Event ;
-    schema:name "제77회 칸 영화제"@ko ;
-    schema:description "2024년 5월 프랑스 칸에서 열린 국제 영화제로 아노라가 처음 상영되었다."@ko .
 
-dm:A00095 a dm:Organization ;
-    schema:name "유니버셜 픽쳐스"@ko ;
-    schema:description "미국의 영화 제작·배급사이다."@ko .
 
-dm:A00096 a dm:Organization ;
-    schema:name "Cre Film"@en ;
-    schema:description "션 베이커의 영화를 만들어 온 미국의 제작사이다."@ko .
 
-dm:A00097 a dm:Organization ;
-    schema:name "FilmNation Entertainment"@en ;
-    schema:description "미국의 영화 제작·판매사이다."@ko .
 
 dm:A00098 a dm:Dilemma ;
     schema:name "이반: 결혼해서 미국에 남을 것인가"@ko ;
-    schema:description "미국에서 결혼해 영주권과 자유를 얻을지, 결혼하지 않고 러시아로 돌아가 가족과 기업 상속을 지킬지를 두고 이반이 내려야 했던 선택이다."@ko ;
-    dm:hasOption dm:A00102 .
+    schema:description "미국에서 결혼해 영주권과 자유를 얻을지, 결혼하지 않고 러시아로 돌아가 가족과 기업 상속을 지킬지를 두고 이반이 내려야 했던 선택이다. 작업자 해석(이중구속 이론): 미국에 남는 선택과 러시아로 돌아가는 선택 모두 서로 다른 손실을 수반한다는 점에서, 이반은 어느 쪽을 택해도 제약을 감수해야 하는 상황에 놓인 것으로 읽을 수 있다."@ko ;
+    dm:hasOption dm:A00102 ;
+    dm:hasDecisionMaker dm:A00105 .
 
 dm:A00099 a dm:Option ;
     schema:name "애니에게 청혼한다"@ko ;
@@ -65,7 +54,7 @@ dm:A00102 a dm:Option ;
 
 dm:A00103 a dm:Event ;
     schema:name "이반과 애니의 라스베이거스 결혼"@ko ;
-    schema:description "라스베이거스 여행 중 이반이 애니에게 청혼하고, 두 사람이 그곳에서 결혼한 일이다."@ko ;
+    schema:description "라스베이거스 여행 중 이반이 애니에게 청혼하고, 두 사람이 그곳에서 결혼한 일이다. 작업자 해석(사회적 교환 이론): 이 사건은 이반이 애니와의 결혼을 통해 미국 체류 가능성을 얻으려는 선택으로도 읽을 수 있다. 다만 이 해석만으로 두 사람의 관계나 결혼 동기 전체를 단정하지 않는다."@ko ;
     dm:hasParticipant dm:A00106, dm:A00105 ;
     schema:location dm:A00114 ;
     anr:relatedInstitution dm:A00109 ;
@@ -77,9 +66,9 @@ dm:A00104 a dm:Concept ;
 
 dm:A00105 a dm:Person ;
     schema:name "이반"@ko ;
-    schema:description "러시아 부호의 아들로, 애칭은 반야이다. 애니가 일하는 업소에 손님으로 찾아온다."@ko ;
+    schema:description "러시아 부호의 아들로, 애칭은 반야이다. 애니가 일하는 업소에 손님으로 찾아온다. 작업자 해석(정체성 유예 이론): 가족의 기대와 미국에서 누리는 삶 사이에서 결정을 내려야 하는 인물로 제시된다는 점에서, 이반의 선택을 자신의 삶의 방향을 정립하는 과정과 연결해 살펴볼 수 있다. 다만 이를 고정된 성격이나 내면 심리로 단정하지 않는다."@ko ;
     anr:staysUnder dm:A00104 ;
-    anr:canmarry dm:A00106, dm:A00111, dm:A00112 .
+    anr:canMarry dm:A00106, dm:A00111, dm:A00112 .
 
 dm:A00106 a dm:Person ;
     schema:name "애니"@ko ;
@@ -89,13 +78,13 @@ dm:A00107 a dm:Person ;
     schema:name "이반 아빠"@ko ;
     schema:description "러시아의 부호로 이반이 미국에 남는 것을 반대한다."@ko ;
     md:hasSon dm:A00105 ;
-    anr:IsAgainst dm:A00103 .
+    anr:isAgainst dm:A00103 .
 
 dm:A00108 a dm:Person ;
     schema:name "이반 엄마"@ko ;
     schema:description "러시아의 부호로 이반이 미국에 남는 것을 반대한다."@ko ;
     md:hasSon dm:A00105 ;
-    anr:IsAgainst dm:A00103 .
+    anr:isAgainst dm:A00103 .
 
 dm:A00109 a dm:Concept ;
     schema:name "네바다주 혼인 허가"@ko ;
@@ -115,7 +104,8 @@ dm:A00112 a dm:Person ;
 
 dm:A00113 a dm:Person ;
     schema:name "이고로"@ko ;
-    schema:description "이반의 부모가 이반을 찾아오라는 일을 시킨 사람들 중 하나다."@ko .
+    schema:description "이반의 부모가 이반을 찾아오라는 일을 시킨 사람들 중 하나다."@ko ;
+    anr:searchesFor dm:A00105 .
 
 dm:A00114 a dm:Place ;
     schema:name "라스베이거스"@ko ;
@@ -128,19 +118,18 @@ dm:A00115 a dm:Scene ;
 
 dm:A00116 a dm:Concept ;
     schema:name "혼인 무효"@ko ;
-    schema:description "혼인 무효 소송은 혼인이 처음부터 성립하지 않았던 것으로 돌리는 절차로, 이미 성립한 혼인을 끝내는 이혼과 다르다. 영어 명칭: annulment."@ko .
+    schema:description "혼인 무효 소송은 혼인이 처음부터 성립하지 않았던 것으로 돌리는 절차로, 이미 성립한 혼인을 끝내는 이혼과 다르다. 영어 명칭: annulment."@ko ;
+    anr:relatedTo dm:A00103 .
 
-dm:A00117 a dm:Concept ;
-    schema:name "혼전 계약서"@ko ;
-    schema:description "결혼 전에 두 사람이 재산 처리 방법 등을 미리 정해 두는 계약이다. 영어 명칭: prenuptial agreement."@ko .
 
 dm:A00118 a dm:Concept ;
     schema:name "위장 결혼"@ko ;
-    schema:description "이민 자격을 얻으려는 목적으로만 하는 결혼으로, 미국에서는 이민 사기에 해당한다. 영어 명칭: marriage fraud."@ko .
+    schema:description "이민 자격을 얻으려는 목적으로만 하는 결혼으로, 미국에서는 이민 사기에 해당한다. 영어 명칭: marriage fraud. 이 개념은 작품 속 결혼을 단정적으로 규정하는 것이 아니라, 결혼과 미국 체류 목적의 관계를 검토할 때 참고할 수 있는 개념이다."@ko ;
+    anr:relatedTo dm:A00103 .
 
 dm:A00119 a dm:Utterance ;
     schema:name "이반의 대사: 미국인이 된다"@ko ;
-    schema:description "이반이 애니에게 청혼하며 하는 말이다. 한국어: 그리고 나는 미국인이 되는 거야! 부모님은 엿이나 먹으라지! 원문(영어): And I become American! And my parents can go screw!"@ko ;
+    schema:description "이반이 애니에게 청혼하며 하는 말이다. 한국어: 그리고 나는 미국인이 되는 거야! 부모님은 엿이나 먹으라지! 원문(영어): And I become American! And my parents can go screw! 작업자 해석(이중구속 이론): 미국에 남으려는 선택과 부모의 기대에 따르는 선택 사이의 갈등이 부모에 대한 반발로 표현된 대사로 읽을 수 있다."@ko ;
     schema:isPartOf dm:A00115 ;
     anr:spokenBy dm:A00105 ;
     anr:spokenTo dm:A00106 ;
@@ -152,8 +141,11 @@ dm:A00148 a dm:Concept ;
 
 dm:A00149 a dm:Utterance ;
     schema:name "이반의 대사: 미국인과 결혼하면, 러시아에 돌아가지 않아도 된다"@ko ;
-    schema:description "이반이 곧 러시아에 돌아가야 하는 상황에서 애니에게 하는 말이다. 한국어: 내가 만약 미국인과 결혼했다면, 돌아가지 않아도 될 텐데. 영어: If I got married to an American, I would never have to go back."@ko ;
-    schema:isPartOf dm:A00150 .
+    schema:description "이반이 곧 러시아에 돌아가야 하는 상황에서 애니에게 하는 말이다. 한국어: 내가 만약 미국인과 결혼했다면, 돌아가지 않아도 될 텐데. 영어: If I got married to an American, I would never have to go back. 작업자 해석(사회적 교환 이론): 이반이 미국인과의 결혼을 미국에 계속 머무를 수 있는 보상과 연결해 생각하고 있음을 드러내는 말로 읽을 수 있다."@ko ;
+    schema:isPartOf dm:A00150 ;
+    anr:spokenBy dm:A00105 ;
+    anr:spokenTo dm:A00106 ;
+    dm:isEvidenceFor dm:A00098 .
 
 dm:A00150 a dm:Scene ;
     schema:name "ANR_S02"@en ;
@@ -161,52 +153,18 @@ dm:A00150 a dm:Scene ;
 
 dm:A00151 a dm:Dilemma ;
     schema:name "이반: 누구와 결혼할 것인가"@ko ;
-    schema:description "애니, 룰루, 크리스탈 셋 중 누구와 결혼할 것인지 선택해야 한다."@ko .
+    schema:description "애니, 룰루, 크리스탈 셋 중 누구와 결혼할 것인지 선택해야 한다. 작업자 해석(의사결정 딜레마 이론): 결혼 상대를 선택하는 문제는 미국 체류와 러시아 귀환이라는 더 큰 선택과 맞물려 있으므로, 각각의 선택지가 가져올 결과를 비교해야 하는 의사결정 상황으로 읽을 수 있다."@ko .
 
 # Additional triples
+# 아래 연결은 위쪽 인스턴스에 이미 선언된 트리플과 중복되지 않는 관계만 기록한다.
 
-dm:A00090 schema:director dm:A00092 .
-dm:A00090 anr:firstShownAt dm:A00094 .
-dm:A00115 schema:isPartOf dm:A00090 .
-
-dm:A00098 dm:hasOption dm:A00102 .
 dm:A00098 dm:hasOption dm:A00151 .
-
-dm:A00099 dm:actualChooser dm:A00105 .
-dm:A00099 dm:isRealizedBy dm:A00103 .
-
-dm:A00103 dm:hasParticipant dm:A00106 .
-dm:A00103 dm:hasParticipant dm:A00105 .
-dm:A00103 schema:location dm:A00114 .
-dm:A00103 anr:relatedInstitution dm:A00109 .
-dm:A00103 dm:isReasonFor dm:A00110 .
-dm:A00103 dm:realizesOption dm:A00099 .
-
-dm:A00105 anr:staysUnder dm:A00104 .
-dm:A00105 anr:canmarry dm:A00106 .
-dm:A00105 anr:canmarry dm:A00111 .
-dm:A00105 anr:canmarry dm:A00112 .
-
-dm:A00107 md:hasSon dm:A00105 .
-dm:A00108 md:hasSon dm:A00105 .
-dm:A00107 anr:isAgainst dm:A00103 .
-dm:A00108 anr:isAgainst dm:A00103 .
-
-dm:A00119 schema:isPartOf dm:A00115 .
-dm:A00119 anr:spokenBy dm:A00105 .
-dm:A00119 anr:spokenTo dm:A00106 .
-dm:A00119 dm:isEvidenceFor dm:A00098 .
-
-dm:A00149 schema:isPartOf dm:A00150 .
 
 dm:A00150 schema:isPartOf dm:A00090 .
 
-dm:A00151 dm:hasOption dm:A00099 .
-dm:A00151 dm:hasOption dm:A00100 .
-dm:A00151 dm:hasOption dm:A00101 .
-dm:A00151 dm:isSubDilemmaOf dm:A00098 .
+dm:A00151 dm:hasOption dm:A00099, dm:A00100, dm:A00101 ;
+    dm:isSubDilemmaOf dm:A00098 .
 
 dm:A00099 anr:concernsPerson dm:A00106 .
 dm:A00100 anr:concernsPerson dm:A00111 .
 dm:A00101 anr:concernsPerson dm:A00112 .
-
