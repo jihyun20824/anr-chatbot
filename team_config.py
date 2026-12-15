@@ -38,4 +38,4 @@ EXHIBIT_MODE = True
 
 # 4. AI 사용 표기
 #    이 앱을 AI 도구로 변형했다면 무엇을 어떻게 했는지 적습니다. 화면 맨 아래에 표시됩니다.
-AI_USE_NOTE = ""                                # 예: "ChatGPT로 대화 상대 선택 버튼을 추가함"
+AI_USE_NOTE = "이 답은 Google Gemini(gemini-3.5-flash-lite)가 생성하는 답변입니다. 이 챗봇을 만들 때 ChatGPT(GPT-6)을 사용하여  데이터, README, Prompt를 검토 및 보완하였으며, 코드화에 사용하였습니다."                                # 예: "ChatGPT로 대화 상대 선택 버튼을 추가함"
