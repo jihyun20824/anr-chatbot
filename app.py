@@ -340,7 +340,6 @@ question = clicked or typed
 # 질문을 선택하거나 입력하면 버튼 영역 제거
 if question:
     suggestion_area.empty()
-    ask(question)
 
 
 # ───────────────── 🔒 엔진 호출 (질문 → 답변) ─────────────────
