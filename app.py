@@ -315,15 +315,32 @@ for m in ss.messages:
         st.markdown(m["content"])
 
 # ✏️ 추천 질문 버튼
-clicked = None
-if SUGGESTED_QUESTIONS and not missing:
-    cols = st.columns(len(SUGGESTED_QUESTIONS))
-    for i, (c, q) in enumerate(zip(cols, SUGGESTED_QUESTIONS)):
-        if c.button(q, use_container_width=True, key=f"suggest_{i}"):
-            clicked = q
 
+# ✏️ 최초 질문 선택 버튼
 typed = st.chat_input(CHAT_PLACEHOLDER, disabled=bool(missing))
+clicked = None
+
+suggestion_area = st.empty()
+
+# 대화에서 사용자가 질문한 적이 있는지 확인
+has_user_message = any(
+    m["role"] == "user" for m in ss.messages
+)
+
+# 첫 질문을 하기 전까지만 추천 질문 표시
+if SUGGESTED_QUESTIONS and not missing and not has_user_message and not typed:
+    with suggestion_area.container():
+        cols = st.columns(len(SUGGESTED_QUESTIONS))
+        for i, (c, q) in enumerate(zip(cols, SUGGESTED_QUESTIONS)):
+            if c.button(q, use_container_width=True, key=f"suggest_{i}"):
+                clicked = q
+
 question = clicked or typed
+
+# 질문을 선택하거나 입력하면 버튼 영역 제거
+if question:
+    suggestion_area.empty()
+    ask(question)
 
 
 # ───────────────── 🔒 엔진 호출 (질문 → 답변) ─────────────────
