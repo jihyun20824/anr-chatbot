@@ -192,6 +192,6 @@ Temperature는 모델 응답의 무작위성과 창의성을 조절하는 매개
 | 리드미 | ChatGPT (GPT-6). 줄글로 쓴 내용 형식 전환. 상위-하위 딜레마 표. 보완점 검토 |
 | 프롬프트 | ChatGPT (GPT-6). 형식 전환. 보완점 검토 |
 | 데이터 | ChatGPT (GPT-6). 보완점 검토. 데이터 파일 형식 전환. |
-| 챗봇 응답 생성 | Google Gemini (Gemini-3.5-flash-light). |
+| 챗봇 응답 생성 | Google Gemini (Gemini-3.5-flash-lite). |
 
 
